@@ -3893,6 +3893,42 @@
 							"text": "Play video automaticaly",
 							"value": "true"
 						}
+						,
+						{
+							"categories": [
+								"Productivity",
+								"Notes",
+								"Collaboration"
+							],
+							"description": "Open-source Notion alternative. Deploy AppFlowy on your self-hosted device. Supports AMD64.",
+							"env": [
+								{
+									"name": "APPFLOWY_PORT",
+									"label": "AppFlowy Port",
+									"default": "8080",
+									"description": "Port for AppFlowy web interface"
+								}
+							],
+							"image": "ghcr.io/appflowy-io/appflowy:latest",
+							"logo": "https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy/main/docs/appflowy_logo.png",
+							"name": "appflowy",
+							"officialDoc": "https://github.com/AppFlowy-IO/AppFlowy",
+							"platform": "linux",
+							"ports": [
+								"8080:8080/tcp"
+							],
+							"restart_policy": "unless-stopped",
+							"title": "AppFlowy",
+							"type": 1,
+							"volumes": [
+								{
+									"bind": "/portainer/Files/AppData/Config/appflowy",
+									"container": "/appflowy_data"
+								}
+							],
+							"webpage": "https://appflowy.io/",
+							"note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://appflowy.io/\" target=\"_blank\">https://appflowy.io/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/AppFlowy-IO/AppFlowy\" target=\"_blank\">https://github.com/AppFlowy-IO/AppFlowy</a><br><br>"
+						}
 					]
 				}
 			],

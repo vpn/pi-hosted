@@ -1,0 +1,41 @@
+{
+  "title": "AppFlowy",
+  "description": "Open-source Notion alternative. Deploy AppFlowy on your self-hosted device. Supports ARM64 and AMD64.",
+  "logo": "https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy/main/docs/appflowy_logo.png",
+  "platform": "linux",
+  "categories": ["Productivity", "Notes", "Collaboration"],
+  "env": [
+    {
+      "name": "APPFLOWY_PORT",
+      "label": "AppFlowy Port",
+      "default": "8080",
+      "description": "Port for AppFlowy web interface"
+    }
+  ],
+  "volumes": [
+    {
+      "container": "/appflowy_data",
+      "bind": "/path/on/host/appflowy_data",
+      "label": "AppFlowy Data Volume"
+    }
+  ],
+  "ports": [
+    {
+      "container": "8080",
+      "host": "8080",
+      "label": "Web UI"
+    }
+  ],
+  "images": [
+    {
+      "image": "ghcr.io/appflowy-io/appflowy:latest",
+      "arch": "amd64",
+      "description": "AppFlowy for AMD64 (x86_64)"
+    },
+    {
+      "image": "ghcr.io/appflowy-io/appflowy:latest",
+      "arch": "arm64",
+      "description": "AppFlowy for ARM64 (Raspberry Pi, etc.)"
+    }
+  ]
+}
