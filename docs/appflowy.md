@@ -1,6 +1,6 @@
 # AppFlowy
 
-AppFlowy is an open-source Notion alternative for notes and tasks. This guide helps you deploy AppFlowy on your self-hosted device using Docker or Portainer.
+AppFlowy is an open-source Notion alternative for notes and tasks. This guide helps you deploy AppFlowy on your self-hosted device using Docker or Portainer. 
 
 ## Features
 - Self-hosted workspace for notes and tasks
